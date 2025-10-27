@@ -1,7 +1,6 @@
 return {
-  'ArcaneSpecs/HexEditor.nvim',
+  "ArcaneSpecs/HexEditor.nvim",
   config = function()
-    require("HexEditor").setup{}
+    require("HexEditor").setup({})
   end,
-
 }
