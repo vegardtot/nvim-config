@@ -6,6 +6,7 @@ return {
       ensure_installed = {
         "lua_ls",
         "clangd",
+        "pyright",
       },
     },
     dependencies = {
@@ -28,7 +29,7 @@ return {
     "WhoIsSethDaniel/mason-tool-installer.nvim",
     opts = {
       ensure_installed = {
-        "stylua",   -- lua formatter
+        "stylua", -- lua formatter
       },
     },
     dependencies = {
