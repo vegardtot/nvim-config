@@ -5,7 +5,7 @@ return {
     config = function()
       local config = require("nvim-treesitter.configs")
       config.setup({
-        ensure_installed = { "lua", "vim", "vimdoc", "markdown" },
+        ensure_installed = { "lua", "vim", "vimdoc" },
         sync_install = false,
         auto_install = true,
         highlight = { enable = true },

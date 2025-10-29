@@ -54,6 +54,7 @@ return {
           end, { "i", "s" }),
         }),
         sources = cmp.config.sources({
+          { name = "lazydev", group_index = 1 },
           { name = "nvim_lsp" },
           { name = "luasnip" }, -- For luasnip users.
         }, {
