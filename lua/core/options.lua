@@ -1,11 +1,10 @@
-vim.cmd("set expandtab")
-vim.cmd("set tabstop=2")
-vim.cmd("set softtabstop=2")
-vim.cmd("set shiftwidth=2")
+vim.o.swapfile = false
+vim.o.number = true
+vim.o.relativenumber = true
+vim.o.signcolumn = "yes"
+vim.o.wrap = false
+vim.o.tabstop = 2
+vim.o.shiftwidth = 2
 vim.g.mapleader = " "
-vim.g.background = "light"
-
-vim.opt.swapfile = false
-
-vim.wo.number = true
-vim.wo.relativenumber = true
+vim.o.winborder = "rounded"
+vim.cmd(":hi statusline guibg=None")
