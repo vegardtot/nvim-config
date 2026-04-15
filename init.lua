@@ -1,3 +1,4 @@
-require("core")
-require("lazy_init")
-require("lsp")
+require("config.options")
+require("config.keymaps")
+require("plugins")
+require("config.lsp")
