@@ -32,6 +32,8 @@ vim.lsp.config("lua_ls", {
 
 local servers = {
     "lua_ls",
+    "zls",
+    "clangd",
 }
 
 for _, server in ipairs(servers) do
